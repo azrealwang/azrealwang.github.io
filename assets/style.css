@@ -277,7 +277,7 @@ sup { font-size: 0.7em; vertical-align: super; line-height: 0; }
   margin-bottom: 10px;
 }
 .pin-label { display: flex; align-items: center; gap: 5px; color: var(--accent); font-weight: 700; align-self: start; }
-.talk-item { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: 32px; align-items: start; padding: 3px 0 28px; border-bottom: 1px solid var(--line); }
+.talk-item { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 24px; align-items: start; padding: 3px 0 28px; border-bottom: 1px solid var(--line); }
 .talk-photo { margin: 0; }
 .talk-photo img { display: block; width: 100%; height: auto; border-radius: 8px; }
 .talk-details h3 { font-size: 1.22rem; line-height: 1.4; letter-spacing: -0.015em; margin: 6px 0 10px; }
@@ -287,7 +287,7 @@ sup { font-size: 0.7em; vertical-align: super; line-height: 0; }
 @media (max-width: 620px) {
   .header-inner { gap: 12px; }
   .nav { gap: 14px; }
-  .talk-item { grid-template-columns: 1fr; gap: 20px; }
-  .talk-photo { max-width: 440px; }
+  .talk-item { grid-template-columns: 1fr; gap: 16px; }
+  .talk-photo { max-width: 220px; }
   .news-pinned { grid-template-columns: 1fr; gap: 6px; }
 }
